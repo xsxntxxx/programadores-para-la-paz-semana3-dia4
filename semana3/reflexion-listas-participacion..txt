@@ -1,8 +1,8 @@
 Reflexión sobre listas y participación – Semana 3 Día 4
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Manuel Santiago Garzón Ramos
+Fecha:19/5/2026
+Nombre de la rama: santiago_garzon
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -19,3 +19,10 @@ En tu respuesta menciona al menos dos de estas ideas:
 - lenguaje claro
 
 Respuesta:
+Organizar la información comunitaria en listas estructuradas y accesibles es fundamental para garantizar la
+transparencia en la gestión colectiva.Cuando los datos se presentan de forma clara, se elimina la confusión
+y se fomenta una participación ciudadana más activa, permitiendo que cualquier vecino se involucre sin barreras
+de comprensión. Asimismo, este orden facilita el seguimiento comunitario de los proyectos, asegurando que los
+compromisos se cumplan de manera verificable. Finalmente, la simplicidad de este formato es una herramienta
+clave para la prevención de desinformación,ya que los datos precisos neutralizan los rumores y consolidan la
+confianza mutua dentro del entorno social.

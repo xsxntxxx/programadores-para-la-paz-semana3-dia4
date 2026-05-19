@@ -2,7 +2,8 @@ const fuentes = [
     "Página institucional",
     "Líder comunitario",
     "Mensaje reenviado",
-    "Documento oficial"
+    "Documento oficial",
+    "Fuente no verificada"
   ]
   
   console.log("Revisión de fuentes con for tradicional:")
